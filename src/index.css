@@ -1,0 +1,44 @@
+/* index.css */
+
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #a9b4e1;
+  color: #2d333c;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Lists */
+ul, ol {
+  list-style: none;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Buttons - default reset */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Input fields - default reset */
+input, textarea {
+  font-family: inherit;
+  outline: none;
+}
